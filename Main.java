@@ -86,14 +86,40 @@ public class Main {
         int smaller = getSmaller(10, 20);  //
         System.out.println(smaller);
 
-     Person p = new Person("Ruri",24);
+        Person p = new Person("Ruri",24);
         System.out.println(p.getName()); // Ruri
         p.setName("Akari");
         p.setAge(25);
         p.introduce();//私はAkariです。年齢は25です。
+
+
+
+        Person[] people = {
+        new Person("Ruri", 24),
+        new Person("Akari", 25),
+        new Person("Yuki", 22)
+    };
+
+    // 一番年齢が高い人を探す
+        Person oldest = people[0]; // とりあえず最初の人を基準にする
+
+        for (int i = 1; i < people.length; i++) {
+        if (people[i].getAge() > oldest.getAge()) {
+        oldest = people[i];
     }
-    public static int getSmaller(int a, int b) {
+}
+
+// 結果を表示
+        for (int i = 0; i < people.length; i++) {
+        people[i].introduce();
+}
+        System.out.println("一番年齢が高い人：");
+        oldest.introduce();
+
+    }
+
+public static int getSmaller(int a, int b) {
         return a < b ? a : b;
-    
+
     }
 }
