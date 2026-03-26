@@ -87,7 +87,10 @@ public class Main {
         System.out.println(smaller);
 
      Person p = new Person("Ruri",24);
-        p.introduce();
+        System.out.println(p.getName()); // Ruri
+        p.setName("Akari");
+        p.setAge(25);
+        p.introduce();//私はAkariです。年齢は25です。
     }
     public static int getSmaller(int a, int b) {
         return a < b ? a : b;
