@@ -1,6 +1,6 @@
 class Person {
-    String name;
-    int age;
+    private String name;
+    private int age;
 
     void introduce() {
         System.out.println("私は" + name + "です。年齢は" + age + "です。");
@@ -9,7 +9,20 @@ public Person(String name, int age) {
         this.name = name;
         this.age = age;
     }
+public String getName() {
+        return this.name;
+    }
+public void setName(String name) {
+        this.name = name;
+    }
+ public int getAge() {
+        return this.age;
+    }
+public void setAge(int age) {
+        this.age = age;
+    }
 }
+
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello World");
