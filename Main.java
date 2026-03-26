@@ -1,0 +1,67 @@
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+        System.out.println("Ruri");
+        System.out.println(5+3);
+        
+        String name = "Ruri";
+        int age = 24;
+
+        System.out.println(name);
+        System.out.println(age);
+
+        System.out.println(name + "は" +age + "です");
+        if (age >= 20) {
+        System.out.println("お酒のめる");
+        } else {
+        System.out.println("まだ飲めない");
+        }
+        
+        int score = 75;
+        if (score >= 80) {
+        System.out.println("優秀");
+        } else if (score >= 60) {
+        System.out.println("合格");
+        } else {
+        System.out.println("不合格");
+        }
+        
+        if (name.equals("Ruri")){
+        System.out.println("本人です");
+        } else {
+        System.out.println("別人です");
+        }
+
+        for (int i = 0; i < 5; i++) {
+        System.out.println(i);
+        }
+        for (int i = 1; i<= 3; i++) {
+        System.out.println("Ruri");
+        }
+        for (int i = 1; i <= 10; i++) {
+        if (i % 2 == 0) {
+        System.out.println(i + "は偶数");
+        }
+        }
+        
+        for (int i = 10; i>= 1; i--) {
+        System.out.println(i);
+        }
+
+        int[] numbers = {10, 50, 30};
+        int max = numbers[0];
+
+        for (int i = 0; i < numbers.length; i++) {
+        if (numbers[i] > max) {
+        max = numbers[i];
+        }
+        }
+        
+        int smaller = getSmaller(10, 20);  //
+        System.out.println(smaller);
+    }
+    public static int getSmaller(int a, int b) {
+        return a < b ? a : b;
+    }
+}
+
