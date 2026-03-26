@@ -119,6 +119,16 @@ public class Main {
         people[i].introduce();
     }
 }
+    Person youngest = people[0]; // とりあえず最初の人を基準にする
+
+    for (int i = 1; i < people.length; i++) {
+    if (people[i].getAge() < youngest.getAge()) {
+        youngest = people[i];
+    }
+}
+
+    System.out.println("一番年齢が低い人：");
+    youngest.introduce();
     }
 
 public static int getSmaller(int a, int b) {
