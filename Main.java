@@ -1,3 +1,11 @@
+class Person {
+    String name;
+    int age;
+
+    void introduce() {
+        System.out.println("私は" + name + "です。年齢は" + age + "です。");
+    }
+}
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello World");
@@ -56,12 +64,18 @@ public class Main {
         max = numbers[i];
         }
         }
+        System.out.println(max);
         
         int smaller = getSmaller(10, 20);  //
         System.out.println(smaller);
+
+     Person p = new Person();
+        p.name = "Ruri";
+        p.age = 24;
+        p.introduce();
     }
     public static int getSmaller(int a, int b) {
         return a < b ? a : b;
+    
     }
 }
-
