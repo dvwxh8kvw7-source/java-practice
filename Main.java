@@ -15,7 +15,7 @@ public String getName() {
 public void setName(String name) {
         this.name = name;
     }
- public int getAge() {
+public int getAge() {
         return this.age;
     }
 public void setAge(int age) {
@@ -92,8 +92,6 @@ public class Main {
         p.setAge(25);
         p.introduce();//私はAkariです。年齢は25です。
 
-
-
         Person[] people = {
         new Person("Ruri", 24),
         new Person("Akari", 25),
@@ -115,7 +113,12 @@ public class Main {
 }
         System.out.println("一番年齢が高い人：");
         oldest.introduce();
-
+        
+        for (int i = 0; i < people.length; i++) {
+    if (people[i].getAge() >= 20) {
+        people[i].introduce();
+    }
+}
     }
 
 public static int getSmaller(int a, int b) {
