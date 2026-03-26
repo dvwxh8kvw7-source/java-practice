@@ -5,6 +5,10 @@ class Person {
     void introduce() {
         System.out.println("私は" + name + "です。年齢は" + age + "です。");
     }
+public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
 }
 public class Main {
     public static void main(String[] args) {
@@ -65,13 +69,11 @@ public class Main {
         }
         }
         System.out.println(max);
-        
+
         int smaller = getSmaller(10, 20);  //
         System.out.println(smaller);
 
-     Person p = new Person();
-        p.name = "Ruri";
-        p.age = 24;
+     Person p = new Person("Ruri",24);
         p.introduce();
     }
     public static int getSmaller(int a, int b) {
